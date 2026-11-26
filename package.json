@@ -1,0 +1,15 @@
+{
+  "name": "ddias-cel",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Vitrine D'DIAS CEL (site estático + Supabase)",
+  "scripts": {
+    "check": "node scripts/check.mjs",
+    "build": "node scripts/build.mjs",
+    "smoke": "node scripts/smoke.mjs",
+    "test": "npm run check && npm run build && npm run smoke"
+  },
+  "devDependencies": { "playwright": "1.49.1" },
+  "engines": { "node": ">=20" }
+}
